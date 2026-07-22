@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* 暗色模式 class 策略 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* 基础主题变量 */
+:root {
+  --color-bg: #f8fafc;
+  --color-text: #0f172a;
+}
+
+.dark {
+  --color-bg: #020617;
+  --color-text: #f1f5f9;
+}
+
+/* 基础样式 */
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
